@@ -7,6 +7,6 @@
     $ sudo apt install libsdl2-ttf-dev
     $ sudo apt install libsdl2-mixer-dev
 
-## Installing LUA
+## Installing Lua
 
     $ sudo apt install liblua5.3-dev
