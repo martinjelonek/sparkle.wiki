@@ -9,4 +9,4 @@
 
 ## Installing Lua
 
-    $ sudo apt install liblua5.3-dev
+    $ sudo apt install liblua5.4-dev
